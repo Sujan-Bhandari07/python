@@ -30,10 +30,13 @@ These are the areas of my learning journey. Listing a topic does not mean I have
 | ➗ **Operators** | Arithmetic, comparison, logical, assignment, identity, membership and more |
 | 🔀 **Conditionals** | `if`, `elif`, `else` |
 | 🔁 **Loops** | `for`, `while`, `break`, `continue`, `pass` |
+| 🔤 **Strings** | String basics |
+| 📋 **Lists** | List basics |
+| 📖 **Dictionaries** | Dictionary basics, key-value pairs |
 | 🧩 **Functions** | Functions, arguments, built-in functions |
 | 📦 **Modules** | Python modules such as `math` |
 | 🛡️ **Exceptions** | `try`, `except`, `else`, `finally` |
-| 🏗️ **OOP** | Classes, objects, constructors, inheritance |
+| 🏗️ **OOP** | Basics of classes and objects, constructors, inheritance |
 
 ## Practice Problems
 
